@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f6f8f16051688aa47a84c3ddb409af88
+timeCreated: 1484171296
+licenseType: Store
+TextScriptImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426254
+  packageName: Atrio | 3D Stylized Sample Project
+  packageVersion: 1.0
+  assetPath: Assets/SharedAssets/TextMeshPro/Fonts/LiberationSans - OFL.txt
+  uploadId: 1079298

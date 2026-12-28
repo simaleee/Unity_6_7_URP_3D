@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b5d3e97d535e09e408abae36ef61297d
+timeCreated: 1425440388
+licenseType: Store
+TextScriptImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426254
+  packageName: Atrio | 3D Stylized Sample Project
+  packageVersion: 1.0
+  assetPath: Assets/SharedAssets/TextMeshPro/Resources/LineBreaking Following Characters.txt
+  uploadId: 1079298
